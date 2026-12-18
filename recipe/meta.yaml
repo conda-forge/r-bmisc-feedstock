@@ -3,7 +3,7 @@
 
 package:
   name: r-bmisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4e7be8f5e54eb040614b1aca3445ecd8fb4cebccfc17fdfada393bbd8e41d9ec
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
